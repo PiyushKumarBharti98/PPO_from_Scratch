@@ -1,0 +1,23 @@
+# Virtual Environments (Created by uv)
+.venv/
+venv/
+env/
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch Saved Models & Weights
+*.pth
+*.pt
+models/*.pth
+
+# Logs and Data
+# *.csv
+# test_results.csv
+
+# IDE and OS Files
+# .vscode/
+.idea/
+.DS_Store
