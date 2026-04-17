@@ -19,8 +19,13 @@ class PPO:
 
         self.hyperparameters(hyperparameters)
 
-        self.obs_dim = env.single_observation_space.shape[0]
-        self.act_dim = env.single_action_space.shape[0]
+        # for training
+        self.obs_dim = env.observation_space.shape[0]
+        self.act_dim = env.action_space.shape[0]
+
+        # for testing
+        # self.obs_dim = env.single_observation_space.shape[0]
+        # self.act_dim = env.single_action_space.shape[0]
 
         # self.obs_dim = env.observation_space
         # self.act_dim = env.action_space
